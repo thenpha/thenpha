@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Then Pha!
 
-<!--
-**thenpha/thenpha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌟 Welcome to My GitHub Profile
 
-Here are some ideas to get you started:
+I'm a learner who loves technology, creativity, and exploring the world of programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I'm currently learning new skills and technologies.
+- 💻 Interested in Web Development and Technology.
+- 🚀 Always excited to learn and build new things.
+- 🎯 My goal is to improve my skills every day.
+
+---
+
+### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,github,vscode" />
+</p>
+
+---
+
+### 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=thenpha&theme=tokyonight" />
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Keep Learning, Keep Growing, Keep Coding! ✨</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ❤️
+</p>
